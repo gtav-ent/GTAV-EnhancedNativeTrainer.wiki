@@ -18,3 +18,5 @@ It's not about every weird option and novelty, and it's not about every niche. O
 ###Important Notes
 
 [[Licensing and Distribution]] - please read this if you're going to work on this project, or create your own version of it
+
+[[Build Instructions]] - having trouble compiling? Read this.
