@@ -1,6 +1,6 @@
-**Enhanced Native Trainer** is a mod for GTA V PC, written in C++ and based on ScriptHook V.
-
 ###Overview
+
+**Enhanced Native Trainer** is a mod for GTA V PC, written in C++ and based on ScriptHook V.
 
 It has taken Alexander Blade's demonstrator as a basis and, as the name suggests, enhanced it.
 
